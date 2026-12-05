@@ -12,3 +12,17 @@ a.list-group-item:hover, a.list-group-item:focus {
 a.list-group-item .list-group-item-heading {
   color: #fff;
 }
+
+/* Inline links in content; the index link list and the nav stay as they are */
+.cover ul:not(.list-unstyled) a,
+.cover p a {
+  text-decoration: underline;
+  text-decoration-color: rgba(255,255,255,.4);
+  text-underline-offset: 3px;
+}
+.cover ul:not(.list-unstyled) a:hover,
+.cover ul:not(.list-unstyled) a:focus,
+.cover p a:hover,
+.cover p a:focus {
+  text-decoration-color: #fff;
+}
