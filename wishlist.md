@@ -11,9 +11,7 @@ redirect_from: /wishlist/
 - PlayStation hry
   - [007 First Light](https://store.playstation.com/en-cz/product/EP3969-PPSA11386_00-007FIRSTLIGHT000/)
   - [Commandos: Origins](https://store.playstation.com/en-cz/product/EP4365-PPSA14708_00-COMMANDOSORIGINS)
-- Cestování
-  - Toaletní taška [Travel Kit 3 Small](https://aersf.com/products/travel-kit-3-small?variant=67619126411360&country=CZ)
-  - Batoh [City Pack Pro 2 X-Pac 24L](https://aersf.com/collections/city-collection/products/city-pack-pro-2-x-pac-24l?country=CZ)
+  - [Dárková karta Playstation obchod](https://www.alza.cz/gaming/playstation-store/18864911.htm)
 
 <!--
 - Oblečení Engelbert Strauss
